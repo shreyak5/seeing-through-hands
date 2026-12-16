@@ -1,12 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>Seeing Through Hands</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="static/css/font-awesome.min.css">
+    <link rel="stylesheet" href="static/css/codemirror.min.css">
+    <link rel="stylesheet" href="static/css/app.css">
 </head>
+
 <body>
-    <!-- TODO: page content -->
-    <h1>Seeing Through Hands</h1>
+    <div class="container" id="main">
+
+        <!-- Title -->
+        <div class="row">
+            <h1 class="col-md-20 text-center">
+                <br><br>
+                Seeing Through Hands: Robust 3D Signer Face Reconstruction via Synthetic Occlusions and Visibility-Guided Temporal Attention<br>
+            </h1>
+            <hr style="margin-top:0px">
+        </div>
+
+        <!-- Authors -->
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <ul class="list-inline">
+                    <!-- Authors, in order -->
+                    <li><a href="mailto:shreya.kumar25@imperial.ac.uk" style="font-size: 20px;">Shreya Kumar</a></li>
+                    <li><a href="mailto:r.zuo@imperial.ac.uk" style="font-size: 20px;">Ronglai Zuo</a></li>
+                </ul>
+                <ul class="list-inline">
+                    <li><span style="font-size: 20px;">Department of Computing - Imperial College London</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Link buttons -->
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <ul class="list-inline">
+                    <li>
+                        <!-- TODO: paper link -->
+                        <a href="#">
+                            <h4><strong>Paper (Coming Soon)</strong></h4>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO: code link -->
+                        <a href="#">
+                            <h4><strong>Code (Coming Soon)</strong></h4>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Teaser -->
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br><br>
+                <hr style="margin-top:0px">
+                <!-- Teaser figure -->
+                <img src="static/images/teaser.png" class="img-responsive" alt="Input frames, visibility scores, reconstructed 3D faces and temporal smoothness error around a hand occlusion"><br>
+                <p class="text-justify" style="font-size: 16px;">
+                    <strong style="font-size: inherit;">Our framework robustly reconstructs temporally smooth 3D faces from sign language videos, even under hand occlusions.</strong>
+                    Trained with synthetic occlusion data and a visibility-guided temporal transformer, our model recovers plausible facial geometry when a signing hand heavily occludes the face (red-bordered frame). A per-frame visibility score (yellow bars) steers temporal attention towards nearby, highly visible frames (red arcs; thicker indicates stronger attention). The plot of temporal smoothness error between adjacent frames (bottom; lower is better) shows that the error of the baselines spikes within the occluded frames (shaded region), while ours remains low throughout, quantitatively confirming that our reconstructions stay stable under occlusion.
+                </p>
+            </div>
+        </div>
+
+        <!-- Abstract -->
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br><br>
+                <h2>Abstract</h2>
+                <hr style="margin-top:0px">
+                <p class="text-justify" style="font-size: 16px;">
+                    Facial expressions play a vital role in sign language interpretation. Accurately reconstructing a signer’s 3D face from a monocular video is therefore an important task, enabling downstream applications such as sign language generation with expressive 3D signing avatars. However, existing 3D face reconstruction methods fall short in this setting, as they are primarily designed for single images and degrade when hands occlude the face, a frequent occurrence during signing. We introduce a 3D face reconstruction method that plausibly recovers facial geometry under hand-over-face occlusions while producing temporally smooth reconstructions across video sequences. Our novel visibility-guided temporal transformer leverages per-frame visibility scores to govern cross-frame information sharing. In addition, we augment training data with synthetic occlusions to provide direct ground-truth supervision for occluded faces. Across three sign language datasets, our method outperforms state-of-the-art reconstruction baselines in temporal smoothness, particularly under heavy occlusion, while maintaining comparable landmark error and producing visibly more realistic reconstructions. Ultimately, our approach enables accurate 3D annotation of sign language data, advancing the generation of realistic signing avatars with meaningful facial expressions.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact and template credit -->
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br><br>
+                <hr style="margin-top:0px">
+                <p class="text-justify" style="font-size: 16px;">
+                    <!-- TODO: contact name and email -->
+                    <!-- Feel free to contact [TODO: name/email] if you have any questions. -->
+                    The website template is adapted from
+                    <a href="https://2000zrl.github.io/seel/" style="font-size: inherit;">SEEL</a>.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- <footer class="container text-justify">
+        <p style="font-size: 14px; color: #666;">© 2026 [TODO: authors]</p>
+    </footer> -->
 </body>
+
 </html>
