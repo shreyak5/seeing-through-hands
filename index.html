@@ -124,6 +124,34 @@
             </div>
         </div>
 
+        <!-- Video Demos -->
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br><br>
+                <h2>Video Demos</h2>
+                <hr style="margin-top:0px">
+
+                <h3>Comparison with Baselines</h3>
+                <video style="width:100%;height:auto;" playsinline autoplay loop preload="metadata" controls muted>
+                    <source src="static/videos/baselines.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="text-justify" style="font-size: 16px;">
+                    Reconstructions over full signing sequences, comparing our method with SMIRK, EMICA and Pixel3DMM. The baselines jitter between frames, particularly when the hand passes over the face, whereas our reconstructions remain stable throughout.
+                </p>
+
+                <br>
+                <h3>Ablations</h3>
+                <video style="width:100%;height:auto;" playsinline autoplay loop preload="metadata" controls muted>
+                    <source src="static/videos/ablations.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="text-justify" style="font-size: 16px;">
+                    The full model compared with two variants: one trained without synthetic occlusions and a spatial-only variant that reconstructs each frame independently. The gain in smoothness over the spatial-only variant is clear. The difference between the temporal models trained with and without synthetic occlusions is more subtle: in several sequences under heavy occlusion, the variant without synthetic occlusions tends towards a closed, neutral mouth beneath the hand, whereas the full model predicts an open mouth when the surrounding frames indicate one.
+                </p>
+            </div>
+        </div>
+
         <!-- Contact and template credit -->
         <div class="row">
             <div class="col-md-12 col-md-offset-0 text-center">
